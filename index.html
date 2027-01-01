@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Chrono-Origami — a paper time-fold adventure</title>
+    <meta name="description" content="Playable 3D origami adventure-puzzle vertical slice: fold bridges and a waterfall staircase of living paper to reach the floating clockwork pagoda." />
+    <link rel="icon" href="./ui/crane_icon_cyan.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div id="scene"></div>
+    <div class="vignette"></div>
+
+    <!-- top-left: fold charges -->
+    <div class="hud hud-charges" aria-label="Fold charges">
+      <div class="hud-label">Fold charges</div>
+      <div class="charge-row">
+        <img class="charge-icon" src="./ui/crane_icon_cyan.svg" alt="fold charge 1 available" />
+        <img class="charge-icon" src="./ui/crane_icon_cyan.svg" alt="fold charge 2 available" />
+        <img class="charge-icon" src="./ui/crane_icon_cyan.svg" alt="fold charge 3 available" />
+      </div>
+    </div>
+
+    <!-- top-right: title -->
+    <div class="hud hud-title">
+      <h1>Chrono&#8202;&middot;&#8202;Origami</h1>
+      <p>the pocket-watch fold</p>
+    </div>
+
+    <!-- top-center: objective -->
+    <div class="hud hud-objective"><span id="objective">Fold the broken bridge — reach the golden crease &#10022;</span></div>
+
+    <!-- bottom-left: brass compass -->
+    <div class="hud hud-compass">
+      <img id="compass" src="./ui/brass_compass.svg" alt="brass compass" />
+      <div id="headingLabel" class="hud-label">N &middot; Paper Cliffs</div>
+    </div>
+
+    <!-- bottom-right: controls hint -->
+    <div class="hud hud-controls">
+      <span><b>WASD</b> move</span><span><b>Space</b> jump</span><span><b>E</b> fold</span><span><b>Drag</b> camera</span><span><b>R</b> reset</span>
+    </div>
+
+    <!-- centre prompt + toast -->
+    <div id="prompt" class="prompt hidden"><kbd>E</kbd><span id="promptText">Pocket-Watch Fold</span></div>
+    <div id="toast" class="toast"></div>
+
+    <!-- touch controls (shown on coarse pointers) -->
+    <div class="touch-dpad" aria-label="touch movement">
+      <button data-key="KeyW" class="tbtn t-up">&#9650;</button>
+      <button data-key="KeyA" class="tbtn t-left">&#9664;</button>
+      <button data-key="KeyS" class="tbtn t-down">&#9660;</button>
+      <button data-key="KeyD" class="tbtn t-right">&#9654;</button>
+    </div>
+    <div class="touch-actions">
+      <button id="btnJump" class="tbtn round">Jump</button>
+      <button id="btnFold" class="tbtn round gold">Fold</button>
+    </div>
+
+    <!-- win banner -->
+    <div id="banner" class="banner hidden" role="dialog" aria-label="pagoda awakened">
+      <div class="banner-card">
+        <img src="./ui/crane_icon_gold.svg" alt="" class="banner-crane" />
+        <h2>The Clockwork Pagoda wakes &#10022;</h2>
+        <p>Bridge folded. Waterfall folded. Time, origami-like, unfolded<br />in your paws — thank you for playing this vertical slice.</p>
+        <button id="btnRestart">&#8635; Fold again (R)</button>
+      </div>
+    </div>
+
+    <!-- loader -->
+    <div id="loader">
+      <img src="./ui/crane_icon_cyan.svg" alt="" class="loader-crane" />
+      <div class="loader-title">Chrono-Origami</div>
+      <div class="loader-sub">folding paper, warming the light&hellip;</div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
