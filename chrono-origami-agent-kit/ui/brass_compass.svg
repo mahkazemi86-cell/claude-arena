@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="brass compass">
+  <defs>
+    <radialGradient id="brass" cx="0.35" cy="0.3" r="0.9">
+      <stop offset="0" stop-color="#f4d98c"/><stop offset="0.55" stop-color="#c69a3f"/><stop offset="1" stop-color="#8a641f"/>
+    </radialGradient>
+    <radialGradient id="face" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0" stop-color="#fff6e0"/><stop offset="1" stop-color="#eadfc2"/>
+    </radialGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#brass)" stroke="#6e4d14" stroke-width="3"/>
+  <circle cx="60" cy="60" r="47" fill="url(#face)" stroke="#a97e2f" stroke-width="2"/>
+  <g stroke="#8a641f" stroke-width="2">
+    <line x1="60" y1="15" x2="60" y2="24"/><line x1="60" y1="96" x2="60" y2="105"/>
+    <line x1="15" y1="60" x2="24" y2="60"/><line x1="96" y1="60" x2="105" y2="60"/>
+    <line x1="28" y1="28" x2="34" y2="34"/><line x1="92" y1="28" x2="86" y2="34"/>
+    <line x1="28" y1="92" x2="34" y2="86"/><line x1="92" y1="92" x2="86" y2="86"/>
+  </g>
+  <g font-family="Georgia, serif" font-size="15" font-weight="bold" text-anchor="middle">
+    <text x="60" y="36" fill="#b03a2e">N</text>
+    <text x="60" y="94" fill="#6e4d14">S</text>
+    <text x="92" y="65" fill="#6e4d14">E</text>
+    <text x="28" y="65" fill="#6e4d14">W</text>
+  </g>
+  <!-- needle pointing north -->
+  <polygon points="60,30 66,60 54,60" fill="#c0392b" stroke="#7b241c" stroke-width="1"/>
+  <polygon points="60,90 66,60 54,60" fill="#8a641f" stroke="#5d4210" stroke-width="1"/>
+  <circle cx="60" cy="60" r="6" fill="url(#brass)" stroke="#6e4d14" stroke-width="1.5"/>
+  <circle cx="60" cy="60" r="2" fill="#5d4210"/>
+</svg>

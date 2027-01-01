@@ -1,0 +1,30 @@
+{
+  "name": "Chrono-Origami",
+  "note": "Rebuilt in this workspace from the task spec: the referenced Drive folder 'lm arena' / chrono-origami-agent-kit.zip was not found in the connected Google Drive account, so equivalent tokens/assets were generated to the written spec.",
+  "colors": {
+    "skyTop": "#e8a58e",
+    "skyHorizon": "#f6cfae",
+    "fog": "#f0c39f",
+    "fogDensity": 0.014,
+    "sun": "#ffd9a8",
+    "hemisphereSky": "#bfe6dd",
+    "hemisphereGround": "#e8b98a",
+    "washi": "#f7efe0",
+    "washiShadow": "#e3cfae",
+    "roofTerracotta": "#c98a6b",
+    "turquoise": "#37c8bd",
+    "turquoiseGlow": "#7ff2e4",
+    "brass": "#c69a3f",
+    "goldCrease": "#ffb020",
+    "foxOrange": "#e07a2e",
+    "pine": "#7fae9a"
+  },
+  "materials": {
+    "washiPaper": { "roughnessMapMin": 0.88, "roughness": 0.93, "flatShading": true },
+    "brass": { "metalness": 0.85, "roughness": 0.35 },
+    "waterfall": { "roughness": 0.15, "metalness": 0.0, "emissiveIntensity": 0.9 }
+  },
+  "post": { "toneMapping": "ACESFilmic", "exposure": 1.12, "bloomStrength": 0.55, "bloomRadius": 0.65, "bloomThreshold": 0.82 },
+  "camera": { "fov": 50, "initialYawDeg": 38, "initialPitchDeg": 18, "distance": 11.5, "targetHeight": 1.4 },
+  "gameplay": { "walkSpeed": 5.2, "jumpVelocity": 8.2, "gravity": -22, "foldCharges": 3 }
+}

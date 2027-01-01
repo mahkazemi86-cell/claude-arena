@@ -1,0 +1,30 @@
+{
+  "name": "chrono-origami",
+  "version": "1.0.0",
+  "description": "Playable 3D origami adventure-puzzle vertical slice (Vite + TypeScript + Three.js)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mahkazemi86-cell/claude-arena.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mahkazemi86-cell/claude-arena/issues"
+  },
+  "homepage": "https://github.com/mahkazemi86-cell/claude-arena#readme",
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "private": "true"
+}
